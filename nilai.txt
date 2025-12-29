@@ -1,0 +1,3 @@
+Budi,85
+Susi,95
+Andi,90
